@@ -1,0 +1,13 @@
+Store ID,Store,City,Opened,Square Feet,FY2025 Net Sales,FY2025 Gross Margin %,FY2025 Transactions,Avg Ticket,Net Sales per Sq Ft,Loyalty Members,Approx. Drive Miles to DC (Albany),Notes
+S01,Eugene,"Eugene, OR",2009-04,42000,3273769,0.367,47873,68.38,78,21400,45,
+S02,Springfield,"Springfield, OR",2012-05,32000,2504677,0.347,34644,72.3,78,14100,47,
+S03,Salem,"Salem, OR",2010-09,40000,3278535,0.369,45468,72.11,82,19800,25,
+S04,Corvallis,"Corvallis, OR",2014-03,30000,2615220,0.365,36334,71.98,87,15200,12,
+S05,Albany (Flagship),"Albany, OR",2008-06,45000,3717091,0.372,57146,65.05,83,22900,0,
+S06,Bend,"Bend, OR",2016-04,38000,3677192,0.374,46660,78.81,97,24800,125,
+S07,Medford,"Medford, OR",2013-08,34000,2839727,0.362,43717,64.96,84,16100,205,
+S08,Grants Pass,"Grants Pass, OR",2017-05,26000,2109407,0.356,29887,70.58,81,10200,180,
+S09,Roseburg,"Roseburg, OR",2015-10,28000,2315464,0.36,31995,72.37,83,10900,115,
+S10,Woodburn,"Woodburn, OR",2019-03,30000,2496688,0.372,36016,69.32,83,12300,40,
+S11,Hood River,"Hood River, OR",2021-06,24000,2003633,0.368,28371,70.62,83,9100,120,
+S12,Riverside,"Klamath Falls, OR",2025-08,28000,711667,0.368,9838,72.34,61,3900,230,Partial year (opened Aug 2025); sales/sq ft annualized
