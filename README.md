@@ -23,8 +23,17 @@ Data-driven recommendation on whether Maven Hardware should open store #13 and w
 | --- | --- |
 | `Expansion Recommendation.pdf` | One-page board summary |
 | `Store #13 Expansion Recommendation.docx` | Full analysis: store performance, town research, comparison, data gaps, sources |
-| `store_performance.xlsx` | FY2025 results for the 12 stores (input) |
-| `candidate_towns.xlsx` | Real Estate site data and forecasts for the 3 towns (input) |
+| `store_performance.xlsx` | FY2025 results for the 12 stores (input, Excel download) |
+| `candidate_towns.xlsx` | Real Estate site data and forecasts for the 3 towns (input, Excel download) |
+
+GitHub can't preview Excel files, so each sheet is also saved as a CSV that opens as a table in the browser:
+
+| Viewable table | From |
+| --- | --- |
+| [Store performance](data/store_performance.csv) | `store_performance.xlsx` |
+| [Bend loyalty by home town](data/bend_loyalty_by_home_town.csv) | `store_performance.xlsx` |
+| [New store ramp-up](data/new_store_ramp_up.csv) | `store_performance.xlsx` |
+| [Candidate towns](data/candidate_towns.csv) | `candidate_towns.xlsx` |
 
 ## Sources
 
