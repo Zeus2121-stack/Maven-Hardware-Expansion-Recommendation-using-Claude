@@ -2,6 +2,8 @@
 
 Data-driven recommendation on whether Maven Hardware should open store #13 and where. Compares 12-store performance with researched population, growth and competition for Redmond, Newberg and Coos Bay, adjusts for past forecast misses, and produces a sourced board one-pager that flags open questions and data gaps.
 
+**Full analysis (live document): [Store #13 Expansion Recommendation](https://claude.ai/artifact/TQtaygc2KQhC8yzSXxFT6c)**
+
 ## Recommendation
 
 **Do not approve store #13 at the December 14, 2026 board meeting.** Make **Coos Bay** the lead candidate, pass on Redmond, hold Newberg, and bring a go or no-go decision back by end of Q1 2027, once store-level profit data and Riverside's 18-month results are in.
@@ -22,7 +24,7 @@ Data-driven recommendation on whether Maven Hardware should open store #13 and w
 | File | What it is |
 | --- | --- |
 | `Expansion Recommendation.pdf` | One-page board summary |
-| `Store #13 Expansion Recommendation.docx` | Full analysis: store performance, town research, comparison, data gaps, sources |
+| [Store #13 Expansion Recommendation](https://claude.ai/artifact/TQtaygc2KQhC8yzSXxFT6c) | Full analysis, live in Claude: store performance, town research, comparison, data gaps, sources (Word copy: `Store #13 Expansion Recommendation.docx`) |
 | `store_performance.xlsx` | FY2025 results for the 12 stores (input, Excel download) |
 | `candidate_towns.xlsx` | Real Estate site data and forecasts for the 3 towns (input, Excel download) |
 
